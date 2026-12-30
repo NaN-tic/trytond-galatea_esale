@@ -239,3 +239,19 @@ msgstr "Quantitat"
 msgctxt "view:product.product:"
 msgid "eSale"
 msgstr "eSale"
+
+msgctxt "field:esale.catalog.menu,header_image:"
+msgid "Header Image"
+msgstr "Imatge de la capçalera"
+
+msgctxt "field:product.category-galatea.website,category:"
+msgid "Category"
+msgstr "Categoria"
+
+msgctxt "field:product.category-galatea.website,website:"
+msgid "Website"
+msgstr "Lloc web"
+
+msgctxt "model:product.category-galatea.website,string:"
+msgid "Product Category - Galatea Website"
+msgstr "Categoria de producte - Lloc web de Galatea"
